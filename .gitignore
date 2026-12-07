@@ -1,3 +1,10 @@
 *.bak
 *.sav
 *.tmp
+
+# Local only: full texts, notes, macOS clutter
+Lit/
+Lit-Notes/
+*.pdf
+*.PDF
+.DS_Store
